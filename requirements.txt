@@ -1,0 +1,6 @@
+gradio
+regex
+numpy
+requests
+mwparserfromhell
+tqdm
